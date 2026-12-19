@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpricer"
+version = "0.0.1"
+description = "Starter template: build a Monte Carlo option pricing library in five milestones"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.15",
+    "numba>=0.59",
+]
+
+[project.optional-dependencies]
+reports = [
+    "matplotlib>=3.8",
+    "pandas>=2.1",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-benchmark>=4.0",
+    "mypy>=1.10",
+    "ruff>=0.5",
+    "black>=24.0",
+    "matplotlib>=3.8",
+    "pandas>=2.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "slow: long-running statistical test (deselect with -m 'not slow')",
+    "m1: Milestone 1 - GBM, European payoffs, engine",
+    "m2: Milestone 2 - payoff classes and model/payoff separation",
+    "m3: Milestone 3 - variance reduction",
+    "m4: Milestone 4 - Greeks",
+    "m5: Milestone 5 - Heston and Numba",
+    "pending: milestone not yet listed in [tool.mcpricer] completed_milestones (added automatically)",
+    "provided: tests of code that ships implemented with the template",
+]
+
+[tool.mcpricer]
+# Add a milestone here ("m1", "m2", ...) once you have implemented it.
+# CI runs `pytest -m "not pending"`, so only completed milestones are enforced.
+completed_milestones = []
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+packages = ["mcpricer"]
+mypy_path = "src"
+
+[[tool.mypy.overrides]]
+module = ["scipy.*", "numba.*"]
+ignore_missing_imports = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
