@@ -77,6 +77,5 @@ test fails, your pricer is telling you something.
 
 ---
 
-Want the full build pack - detailed brief, the 20 interview questions you'll
-be asked on this project with model answers, common mistakes, and a code
-review? → [https://topmate.io/darshan_ahire](https://topmate.io/darshan_ahire)
+Want the full Build Pack - detailed brief, the 20 interview questions you'll
+be asked on this project with model answers, common mistakes and CV lines? → [https://topmate.io/darshan_ahire](https://topmate.io/darshan_ahire)
