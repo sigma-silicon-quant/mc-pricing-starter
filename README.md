@@ -1,6 +1,6 @@
 # Monte Carlo Pricing Library - starter template
 
-**Quant projects that get you hired, Project 01.**
+**Quant projects that get you hired, Project 01** · by Darshan Ahire, Tailwise Risk.
 
 A Monte Carlo pricer is the one project that touches everything a quant
 interview probes: probability (convergence, the 1/sqrt(N) law, confidence
