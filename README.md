@@ -79,4 +79,4 @@ test fails, your pricer is telling you something.
 
 Want the full build pack - detailed brief, the 20 interview questions you'll
 be asked on this project with model answers, common mistakes, and a code
-review? → <TOPMATE_LINK>
+review? → [https://topmate.io/darshan_ahire](https://topmate.io/darshan_ahire)
